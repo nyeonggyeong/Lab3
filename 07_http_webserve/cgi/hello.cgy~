@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    // CGI¿ ¿¿¿ ¿¿ ¿¿ ¿¿
+    printf("Content-Type: text/html; charset=UTF-8\r\n\r\n");
+
+    printf("<h2>CGI ¿¿ ¿¿!</h2>");
+    printf("<p>REQUEST_METHOD = %s</p>", getenv("REQUEST_METHOD"));
+
+    return 0;
+}
+

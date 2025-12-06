@@ -1,0 +1,5 @@
+/root/Lab3/09_gui_calculator/build/CMakeFiles/calculator.dir
+/root/Lab3/09_gui_calculator/build/CMakeFiles/edit_cache.dir
+/root/Lab3/09_gui_calculator/build/CMakeFiles/rebuild_cache.dir
+/root/Lab3/09_gui_calculator/build/CMakeFiles/calculator_autogen_timestamp_deps.dir
+/root/Lab3/09_gui_calculator/build/CMakeFiles/calculator_autogen.dir
